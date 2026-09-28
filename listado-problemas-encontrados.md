@@ -1,2 +1,2 @@
--problema para hacer comit porque no me encontraba la carpeta
--problema para subir a git hub los cambios
+* * -problema para hacer commit porque no encontraba fichero
+* * -problema para hacer commit a github
